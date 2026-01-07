@@ -43,6 +43,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "58905e9d-bf12-4c6a-ae7f-37bf1e238713"
+      }
+    },
+    "owner": "bforc"
   }
 }
